@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background: url('../bg-body.jpg');
+
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.fokontener{
+    max-width: 800px;
+    margin: 0 auto;
+    width: 95%;
+    background-color: #eeeeee;
+}
+
+.fejlec{
+    background: url('../bg-header.jpg');
+    height: 360px;
+    position: relative;
+}
+
+ul{
+    list-style: none;
+}
+
+.menu{
+    background-color: rgba(255,0,0,70%);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+li{
+    float: left;
+}
+
+a{
+    padding: 10px;
+}
+
+.ul::after {
+  content: "";
+  clear: both;
+  display: table;
+}
